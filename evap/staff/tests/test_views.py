@@ -3273,7 +3273,7 @@ class TestSemesterFlaggedTextAnswersView(WebTestStaffMode):
         response = self.app.get(self.url, user=self.manager)
         self.assertContains(response, "There are no flagged textanswers")
 
-        expected_texts = [
+        expected_texts = [ 
             "Answer 0 0",
             "Answer 0 1",
             "Answer 1 0",
